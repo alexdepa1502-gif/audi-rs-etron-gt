@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Audi RS e-tron GT | Офіційний дилер</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Фонове відео на весь сайт -->
+  <video class="bg-video" poster="img/video-poster.jpg" autoplay muted loop playsinline preload="auto" aria-hidden="true">
+    <source src="video/video-poster.webm" type="video/webm">
+  </video>
+  <div class="bg-overlay"></div>
+
+  <header class="header">
+    <div class="container header__container">
+      <a href="#top" class="logo" aria-label="Audi — на початок">
+        <svg class="logo__icon" viewBox="0 0 96 36" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+          <circle cx="20" cy="18" r="14"/><circle cx="38" cy="18" r="14"/>
+          <circle cx="58" cy="18" r="14"/><circle cx="76" cy="18" r="14"/>
+        </svg>
+      </a>
+
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Меню">
+      <nav class="nav" aria-label="Головне меню">
+        <ul class="nav__list">
+          <li><a href="#catalog" class="nav__link">Модельний ряд</a></li>
+          <li><a href="#services" class="nav__link">Послуги та сервіс</a></li>
+          <li><a href="#pricing" class="nav__link">Спецпропозиції</a></li>
+          <li><a href="#contacts" class="nav__link">Контакти</a></li>
+        </ul>
+      </nav>
+
+      <a href="#testdrive" class="btn btn--ghost header__cta">Тест-драйв</a>
+
+      <label for="menu-toggle" class="burger" aria-label="Відкрити меню"><span></span><span></span><span></span></label>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero" id="catalog">
+      <div class="container hero__container">
+        <div class="hero__content">
+          <h1 class="hero__title">Майбутнє вже тут.<br>Audi RS e-tron GT</h1>
+          <p class="hero__desc">Відчуйте електричну потужність до 646 к.с. та безкомпромісний комфорт у кожній деталі.</p>
+          <a href="#pricing" class="btn btn--primary hero__btn">Обрати комплектацію</a>
+        </div>
+        <div class="hero__media">
+          <img class="hero__img" src="img/car.jpg" alt="Audi RS e-tron GT у русі" width="1200" height="700">
+        </div>
+      </div>
+    </section>
+
+    <!-- ПОСЛУГИ -->
+    <section class="services" id="services">
+      <div class="container">
+        <h2 class="section-title">Послуги та привілеї</h2>
+        <div class="services__grid">
+          <article class="card">
+            <span class="card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.2 8-8 9-4.8-1-8-4.5-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg>
+            </span>
+            <h3 class="card__title">Офіційна гарантія 5 років</h3>
+            <p class="card__text">Повна підтримка та сервісне обслуговування за стандартами Audi.</p>
+          </article>
+          <article class="card">
+            <span class="card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h11l-3-3"/><path d="M17 17H6l3 3"/></svg>
+            </span>
+            <h3 class="card__title">Trade-In та викуп</h3>
+            <p class="card__text">Швидкий обмін поточного авто на новий Audi з максимальною вигодою.</p>
+          </article>
+          <article class="card">
+            <span class="card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19L19 5"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></svg>
+            </span>
+            <h3 class="card__title">Індивідуальний лізинг</h3>
+            <p class="card__text">Спеціальні програми фінансування з гнучким графіком платежів.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- КОМПЛЕКТАЦІЇ -->
+    <section class="pricing" id="pricing">
+      <div class="container">
+        <h2 class="section-title">Комплектації та ціни</h2>
+        <div class="pricing__grid">
+
+          <article class="plan">
+            <h3 class="plan__name">Advanced</h3>
+            <p class="plan__price"><small>від</small> 3 450 000 <span>грн</span></p>
+            <ul class="plan__list">
+              <li>Електротяга: 476 к.с.</li>
+              <li>Розгін 0-100: 4.1 с</li>
+              <li>Запас ходу: до 488 км</li>
+            </ul>
+            <a class="btn btn--ghost plan__btn" href="#testdrive">Замовити Advanced</a>
+          </article>
+
+          <article class="plan plan--featured">
+            <span class="plan__badge">Найпопулярніший</span>
+            <h3 class="plan__name">S line</h3>
+            <p class="plan__price"><small>від</small> 4 120 000 <span>грн</span></p>
+            <ul class="plan__list">
+              <li>Електротяга: 530 к.с.</li>
+              <li>Розгін 0-100: 3.7 с</li>
+              <li>Запас ходу: до 472 км</li>
+            </ul>
+            <a class="btn btn--primary plan__btn" href="#testdrive">Замовити S line</a>
+          </article>
+
+          <article class="plan">
+            <h3 class="plan__name">RS Performance</h3>
+            <p class="plan__price"><small>від</small> 5 350 000 <span>грн</span></p>
+            <ul class="plan__list">
+              <li>Електротяга: 646 к.с.</li>
+              <li>Розгін 0-100: 3.3 с</li>
+              <li>Запас ходу: до 495 км</li>
+            </ul>
+            <a class="btn btn--ghost plan__btn" href="#testdrive">Замовити RS Performance</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ПОРІВНЯННЯ КОМПЛЕКТАЦІЙ -->
+    <section class="compare" id="compare">
+      <div class="container">
+        <h2 class="section-title">Порівняння комплектацій</h2>
+        <div class="table-wrap">
+          <table class="table">
+            <caption class="table__caption">Порівняння комплектацій Audi RS e-tron GT. Ціни вказано від.</caption>
+            <thead>
+              <tr>
+                <th scope="col">Параметр</th>
+                <th scope="col">Advanced</th>
+                <th scope="col">S line</th>
+                <th scope="col">RS Performance</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Електротяга</th>
+                <td>476 к.с.</td>
+                <td>530 к.с.</td>
+                <td>646 к.с.</td>
+              </tr>
+              <tr>
+                <th scope="row">Розгін 0–100</th>
+                <td>4.1 с</td>
+                <td>3.7 с</td>
+                <td>3.3 с</td>
+              </tr>
+              <tr>
+                <th scope="row">Запас ходу</th>
+                <td>до 488 км</td>
+                <td>до 472 км</td>
+                <td>до 495 км</td>
+              </tr>
+              <tr>
+                <th scope="row">Ціна</th>
+                <td>від 3 450 000 грн</td>
+                <td>від 4 120 000 грн</td>
+                <td>від 5 350 000 грн</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ГАЛЕРЕЯ (ВСІ JPG) -->
+    <section class="gallery" id="gallery">
+      <div class="container">
+        <h2 class="section-title">Галерея інновацій</h2>
+        <div class="gallery__grid">
+          <figure class="gallery__item">
+            <img src="img/gallery-3.jpg" alt="Салон Audi RS e-tron GT" width="600" height="340" loading="lazy">
+          </figure>
+          <figure class="gallery__item">
+            <img src="img/gallery-2.jpg" alt="Матричні фари Audi" width="600" height="340" loading="lazy">
+          </figure>
+          <figure class="gallery__item">
+            <img src="img/gallery-1.jpg" alt="Диск із червоним гальмівним супортом" width="600" height="340" loading="lazy">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ТЕСТ-ДРАЙВ -->
+    <section class="testdrive" id="testdrive">
+      <div class="container">
+        <div class="testdrive__card">
+          <h2 class="testdrive__title">Запишіться на персональний тест-драйв</h2>
+          <p class="testdrive__text">Заповніть форму, і менеджер зв'яжеться з вами протягом 15 хвилин у робочий час.</p>
+          <form class="form" action="https://formspree.io/f/xdegzwbd" method="post">
+
+            <fieldset class="form__fieldset">
+              <legend class="form__legend">Ваші контакти</legend>
+              <div class="form__grid">
+                <div class="field">
+                  <label class="field__label" for="name">Ім'я</label>
+                  <input class="input" type="text" id="name" name="name" placeholder="Ваше ім'я" autocomplete="given-name" required>
+                </div>
+                <div class="field">
+                  <label class="field__label" for="phone">Телефон</label>
+                  <input class="input" type="tel" id="phone" name="phone" placeholder="+380971234567" autocomplete="tel" pattern="^\+?[0-9\s\-\(\)]{10,18}$" required>
+                </div>
+                <div class="field field--full">
+                  <label class="field__label" for="email">Пошта</label>
+                  <input class="input" type="email" id="email" name="email" placeholder="name@example.com" autocomplete="email" required>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="form__fieldset">
+              <legend class="form__legend">Параметри візиту</legend>
+              <div class="form__grid">
+                <div class="field">
+                  <label class="field__label" for="trim">Комплектація</label>
+                  <select class="input" id="trim" name="trim" required>
+                    <option value="" selected disabled>Оберіть комплектацію</option>
+                    <option value="advanced">Advanced</option>
+                    <option value="s-line">S line</option>
+                    <option value="rs-performance">RS Performance</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label class="field__label" for="date">Бажана дата</label>
+                  <input class="input" type="date" id="date" name="date" required>
+                </div>
+
+                <fieldset class="field field--full field--group">
+                  <legend class="field__label">Як з вами зв'язатися</legend>
+                  <div class="choices">
+                    <label class="choice">
+                      <input type="radio" name="contact" value="call" checked>
+                      <span>Подзвонити</span>
+                    </label>
+                    <label class="choice">
+                      <input type="radio" name="contact" value="messenger">
+                      <span>Написати в месенджер</span>
+                    </label>
+                  </div>
+                </fieldset>
+
+                <div class="field field--full">
+                  <label class="field__label" for="comment">Коментар</label>
+                  <textarea class="input" id="comment" name="comment" rows="4" placeholder="Побажання до тест-драйву (необов'язково)"></textarea>
+                </div>
+              </div>
+            </fieldset>
+
+            <label class="choice form__agree">
+              <input type="checkbox" name="agree" required>
+              <span>Погоджуюсь на обробку персональних даних</span>
+            </label>
+
+            <button type="submit" class="btn btn--primary form__submit">Записатися на тест-драйв</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" id="contacts">
+    <div class="container footer__container">
+      <div class="footer__col footer__col--brand">
+        <svg class="logo__icon" viewBox="0 0 96 36" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+          <circle cx="20" cy="18" r="14"/><circle cx="38" cy="18" r="14"/>
+          <circle cx="58" cy="18" r="14"/><circle cx="76" cy="18" r="14"/>
+        </svg>
+        <p>Офіційний дилерський центр Audi в Україні. Продаж, сертифікований сервіс та гарантійне обслуговування електромобілів майбутнього.</p>
+        <p class="footer__copy">© 2026 Audi Ukraine. Всі права захищено.</p>
+      </div>
+
+      <div class="footer__col">
+        <h3 class="footer__title">Каталог</h3>
+        <ul>
+          <li><a href="#catalog">Audi RS e-tron GT</a></li>
+          <li><a href="#catalog">Audi Q8 e-tron</a></li>
+          <li><a href="#catalog">Audi Q4 e-tron</a></li>
+          <li><a href="#catalog">Audi A6 e-tron</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h3 class="footer__title">Контакти</h3>
+        <ul>
+          <li>м. Київ, вул. Кільцева, 4</li>
+          <li><a href="tel:+380440000000">+380 44 000 00 00</a></li>
+          <li><a href="mailto:info@audi-center.ua">info@audi-center.ua</a></li>
+          <li>Пн-Нд: 09:00 - 20:00</li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
